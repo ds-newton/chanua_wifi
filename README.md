@@ -1,4 +1,4 @@
-# 📡 Chanua Internet — Setup & Usage Guide
+# 📡 Chanua WiFi — Setup & Usage Guide
 
 ## What This System Does
 
